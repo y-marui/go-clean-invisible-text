@@ -1,3 +1,6 @@
+---
+description: "文字の扱いの規範となる方針。Allow、Block（置換・削除）、Warn の分類、ZWJ・ZWNJ と異体字セレクタの文脈規則、allow-list による例外、暗黙の正規化をしないことを扱う。コードポイントの扱いを変更・確認するときに読む。"
+---
 # Character Policy
 
 This file is the normative source for character handling. Every code point

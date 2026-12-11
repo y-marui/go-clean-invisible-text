@@ -1,3 +1,6 @@
+---
+description: "pre-commit 連携の説明。同梱の 2 つのフック（check と fix）、types: [text] の方針、導入方法を扱う。pre-commit フックを設定・変更するときに読む。"
+---
 # pre-commit Integration
 
 The hook receives all staged text filenames in one invocation.

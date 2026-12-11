@@ -1,3 +1,6 @@
+---
+description: "リリース手順。対象 OS とアーキテクチャの一覧、リリースの切り方、ダウンロードしたバイナリの検証、macOS のコード署名と公証、対応アーキテクチャを扱う。リリースやビルド構成を変更するときに読む。"
+---
 # Release Process
 
 `.github/workflows/release.yml` builds and publishes standalone binaries for

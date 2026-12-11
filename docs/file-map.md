@@ -1,3 +1,6 @@
+---
+description: "ファイル単位の依存関係マップ。cleaner、allowlist、pre-commit 連携の各ファイルの役割と依存を扱う。変更の影響範囲を調べるとき、コードの場所を探すときに読む。"
+---
 # File Map
 
 _Last updated: 2026-08-31_

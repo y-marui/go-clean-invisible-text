@@ -1,3 +1,6 @@
+---
+description: "ADR 0003。コードポイント単位・ファイル単位の allow-list（CLI フラグと設定ファイル、reason の必須化、連続長のガード）の設計判断を扱う。allow-list の仕様を変更するときに読む。"
+---
 # ADR 0003: per-code-point/file allow-list
 
 ## Status

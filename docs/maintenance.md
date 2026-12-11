@@ -1,3 +1,6 @@
+---
+description: "docs/ を更新するためのローカル LLM（読み取り専用）向けプロンプト集。architecture.md と file-map.md の更新手順を扱う。ドキュメントの定期更新をするときに読む。"
+---
 # Maintenance
 
 Prompts for a local LLM (read-only) to draft updates to `docs/` files. The

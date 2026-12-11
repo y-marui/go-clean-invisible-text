@@ -1,3 +1,6 @@
+---
+description: "ADR 0001。新しい CLI を Go で実装する決定と、その背景・既存ツールの検討・結果を扱う。実装言語を選んだ理由を確認するときに読む。"
+---
 # ADR 0001: Implement a new Go CLI
 
 ## Status

@@ -1,3 +1,6 @@
+---
+description: "ADR 0002。v1.0 の互換性とサポート方針（最低 OS バージョン、対応アーキテクチャ、Unicode テーブルの更新方針、CLI・JSON の互換性、セキュリティ対応）を扱う。リリースや互換性に関わる変更の前に読む。"
+---
 # ADR 0002: v1.0 compatibility and support policy
 
 ## Status
