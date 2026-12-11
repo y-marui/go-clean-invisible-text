@@ -1,3 +1,6 @@
+---
+description: "CLI の契約。サブコマンド（check、fix、explain、clean）、フラグ、allow-list フラグ、診断メッセージ、JSON 出力、互換性を扱う。コマンドラインや出力形式を変更・確認するときに読む。"
+---
 # CLI Contract
 
 The installed command is `clean-invisible-text` (`cmd/clean-invisible-text`).

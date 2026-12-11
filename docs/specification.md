@@ -1,3 +1,6 @@
+---
+description: "機能仕様。対象範囲、入力、保持する内容、操作（check、fix、explain、clean）、終了ステータス、ファイル書き換えの要件を扱う。動作の定義を確認・変更するときに読む。"
+---
 # Specification
 
 ## Scope

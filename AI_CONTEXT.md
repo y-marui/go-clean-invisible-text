@@ -1,3 +1,6 @@
+---
+description: "このプロジェクト（clean-invisible-text、Go 製 CLI）の AI 向けコンテキスト。参照順、プロジェクト概要、適用している憲章の要点、ドキュメント同期ルール、プロジェクト固有ルール、禁止事項を扱う。タスク開始時に最初に読む。"
+---
 ## Reference Order
 
 AI reads the following in order at the start of a task:
