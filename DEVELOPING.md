@@ -19,8 +19,7 @@ See the [Makefile](Makefile) for the exact commands each target runs.
 
 ## Project Layout
 
-See [docs/architecture.md](docs/architecture.md) for directory structure and
-[docs/file-map.md](docs/file-map.md) for file-level dependencies.
+See [docs/architecture.md](docs/architecture.md) for directory structure.
 
 ## Conventions
 

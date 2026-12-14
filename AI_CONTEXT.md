@@ -11,7 +11,6 @@ AI reads the following in order at the start of a task:
 Read as needed (any order):
 - `CONTRIBUTING.md` (PR/Issue rules)
 - `docs/architecture.md` (module/component structure)
-- `docs/file-map.md` (file-level dependencies; explore and append if stale or missing)
 - `docs/specification.md`, `docs/character-policy.md`, `docs/security-model.md`, `docs/cli.md` (behavior specification, the normative source)
 - `docs/ui-design.md` (not applicable — this is a CLI tool)
 
